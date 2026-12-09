@@ -1,0 +1,4 @@
+Caso,Segmento,Pct_Computador,Pct_Internet,Valor_Base_SHAP,Real_Excel_STEM_%,Predicho_Excel_STEM_%,Error_pp,Top4_Contribuciones_SHAP
+Caso 1 (Polo Alto STEM),BOGOTÁ D.C. | Urbano (Cabecera) | Hombre,54.93,82.86,24.51,52.28,42.68,-9.6,Ratio_PC_sobre_Int (+18.46 pp); Log_Poblacion (-4.29 pp); Es_Rural (+1.81 pp); Pct_Smartphone (+1.58 pp)
+Caso 2 (Segmento Mediano),RISARALDA | Rural / Centros Poblados | Hombre,20.4,68.3,24.51,22.34,20.75,-1.59,Ratio_PC_sobre_Int (-3.06 pp); Es_Rural (-1.88 pp); Pct_Internet (+0.75 pp); Log_Poblacion (+0.73 pp)
+Caso 3 (Polo Rezagado),VICHADA | Rural / Centros Poblados | Mujer,6.58,21.36,24.51,5.92,12.03,6.12,Pct_Celular (-6.83 pp); Pct_Smartphone (-5.40 pp); Pct_Internet (+5.15 pp); Indice_Disp_Ocio_Movil (-2.97 pp)

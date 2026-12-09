@@ -1,0 +1,7 @@
+Modelo,Mejores_Hiperparametros,Tiempo_GridSearch_seg,RMSE_CV_Media,RMSE_Test,R2_Test
+Línea Base (Dummy Mean),{'strategy': 'mean'},5.695,10.7554,12.0014,-0.0002
+Ridge (L2),{'alpha': 1.0},1.488,5.1586,5.7835,0.7677
+ElasticNet (L1+L2),"{'alpha': 0.1, 'l1_ratio': 0.9}",4.83,5.1497,5.5834,0.7835
+SVR (Kernel RBF),"{'C': 50.0, 'epsilon': 1.0, 'gamma': 0.01}",10.424,5.112,6.5795,0.6994
+Random Forest,"{'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 100}",78.581,5.4248,5.7131,0.7734
+Gradient Boosting,"{'learning_rate': 0.1, 'max_depth': 2, 'n_estimators': 100}",29.245,5.5993,5.4837,0.7912

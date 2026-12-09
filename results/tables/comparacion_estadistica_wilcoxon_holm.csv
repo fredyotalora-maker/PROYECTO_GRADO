@@ -1,0 +1,9 @@
+Modelo_A,Modelo_B,Delta_RMSE_Media,Wilcoxon_W,p_Wilcoxon_crudo,Diff_Rango_Nemenyi,p_Nemenyi,p_Wilcoxon_Holm,Significativo_0.05
+Ridge (L2),Línea Base (Dummy Mean),-5.5968,0.0,0.001953125,3.2,0.0018210404826943805,0.015625,SÍ
+ElasticNet (L1+L2),Línea Base (Dummy Mean),-5.6057,0.0,0.001953125,3.8,8.159126655382654e-05,0.015625,SÍ
+SVR (Kernel RBF),Línea Base (Dummy Mean),-5.6435,0.0,0.001953125,3.2,0.0018210404826943805,0.015625,SÍ
+Random Forest,Línea Base (Dummy Mean),-5.3306,0.0,0.001953125,2.9,0.0069921960530331395,0.015625,SÍ
+Gradient Boosting,Línea Base (Dummy Mean),-5.1561,0.0,0.001953125,1.9,0.2059902501266555,0.015625,SÍ
+ElasticNet (L1+L2),Ridge (L2),-0.0089,25.0,0.845703125,0.6,0.9799394798842627,1.0,NO
+ElasticNet (L1+L2),SVR (Kernel RBF),0.0378,27.0,1.0,0.6,0.9799394798842627,1.0,NO
+Ridge (L2),SVR (Kernel RBF),0.0466,27.0,1.0,0.0,1.0,1.0,NO

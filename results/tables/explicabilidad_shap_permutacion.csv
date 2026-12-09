@@ -1,0 +1,12 @@
+Variable,SHAP_Media_Abs_pp,Permutacion_Delta_RMSE,Permutacion_DE
+Ratio_PC_sobre_Int,5.9977,7.5629,0.9668
+Es_Rural,1.845,0.9203,0.2993
+Log_Poblacion,1.567,0.3808,0.2696
+Indice_Disp_Ocio_Movil,1.4229,0.4393,0.2899
+Pct_Smartphone,1.0939,0.671,0.2703
+Pct_Celular,1.0415,0.6143,0.2911
+Pct_Internet,1.0355,0.2048,0.2655
+Indice_Disp_Productivo,0.0,0.0,0.0
+Pct_Computador,0.0,0.0,0.0
+Ratio_Productivo_Ocio,0.0,0.0,0.0
+Es_Mujer,0.0,0.0,0.0
